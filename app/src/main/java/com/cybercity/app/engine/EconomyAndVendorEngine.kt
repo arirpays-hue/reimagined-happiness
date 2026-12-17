@@ -153,7 +153,7 @@ class EconomyAndVendorEngine(
         val cost = getDiscountedPrice(240, vendor.gangId)
         if (!spendCredits(cost, "2 ערכות ריפוי")) return false to "נדרש €\$$cost"
         healCharges = (healCharges + 2).coerceAtMost(12)
-        return true to "נוספו 2 ערכות ריפוי (סה"כ $healCharges)"
+        return true to "נוספו 2 ערכות ריפוי (סה״כ $healCharges)"
     }
 
     fun buyBuffConsumable(name: String, baseCost: Int, damageBonus: Float, speedBonus: Float, armorBonus: Int, vendor: VendorDef): Pair<Boolean, String> {
