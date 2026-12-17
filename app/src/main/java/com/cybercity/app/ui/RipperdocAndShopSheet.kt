@@ -288,7 +288,7 @@ private fun ColumnScope.VehicleGarageContent(ui: GameUiState, vendor: VendorDef,
             ) {
                 Column(Modifier.weight(1f)) {
                     Text("${v.name} (${v.type.displayName})", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
-                    Text("מהירות: ${(v.maxSpeed * 3.6f).toInt()} קמ"ש • HP: ${v.maxHealth} • שריון: ${v.armor}", color = CyberCyan, fontSize = 11.sp)
+                    Text("מהירות: ${(v.maxSpeed * 3.6f).toInt()} קמ״ש • HP: ${v.maxHealth} • שריון: ${v.armor}", color = CyberCyan, fontSize = 11.sp)
                     Text(v.description, color = Color.LightGray, fontSize = 10.sp)
                 }
                 Button(
