@@ -471,7 +471,7 @@ fun CyberHudOverlay(
                         val lvlStr = if (ui.weaponUpgradeLevel > 0) " +${ui.weaponUpgradeLevel}" else ""
                         Text("$wName$lvlStr", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                         val ammoLine = if (ui.equippedWeapon?.isMelee == true) {
-                            "קפא"פ • החלף נשק"
+                            "קפא״פ • החלף נשק"
                         } else {
                             "${ui.ammoInMag} / ${ui.ammoReserveCount} • ${ui.equippedAmmoType.displayName}"
                         }
