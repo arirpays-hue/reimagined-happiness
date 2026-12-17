@@ -1,0 +1,98 @@
+{
+  "ripperdocs": [
+    {
+      "id": "rip_slums",
+      "name": "Viktor 'Alley' Clinic",
+      "district": "SLUMS",
+      "specialty": "ניידות והתגנבות (Sandevistan / Camo / Faceplate)",
+      "gangId": "STREET_PUNKS",
+      "trustTier": 4,
+      "installFeePercent": 0.08,
+      "x": -42,
+      "z": -36,
+      "colorHex": "#FF00AA"
+    },
+    {
+      "id": "rip_neon",
+      "name": "Kurokawa Cyber-Med",
+      "district": "NEON_CORE",
+      "specialty": "Netrunning, Cyberdecks ושתלי RAM/Kiroshi",
+      "gangId": "NET_SYNDICATE",
+      "trustTier": 5,
+      "installFeePercent": 0.12,
+      "x": 36,
+      "z": -32,
+      "colorHex": "#00E5FF"
+    },
+    {
+      "id": "rip_industrial",
+      "name": "Chrome Forge Ripper",
+      "district": "INDUSTRIAL",
+      "specialty": "קרב כבד, Berserk, Gorilla Arms ו-Apogee",
+      "gangId": "CHROME_BRUISERS",
+      "trustTier": 5,
+      "installFeePercent": 0.1,
+      "x": -44,
+      "z": 42,
+      "colorHex": "#FF6D00"
+    },
+    {
+      "id": "rip_harbor",
+      "name": "Harbor Bio-Trauma",
+      "district": "HARBOR",
+      "specialty": "רפואה, שריון, Second Heart ו-Pain Editor",
+      "gangId": "NCPD_CORP",
+      "trustTier": 5,
+      "installFeePercent": 0.15,
+      "x": 44,
+      "z": 40,
+      "colorHex": "#00E676"
+    }
+  ],
+  "shops": [
+    {
+      "id": "shop_weapons_black",
+      "name": "2nd Amendment Black Market",
+      "type": "WEAPON_DEALER",
+      "district": "SLUMS",
+      "gangId": "STREET_PUNKS",
+      "x": -22,
+      "z": -48,
+      "colorHex": "#FF5252",
+      "description": "נשקים חמים, נשקי טק, נשקים חכמים, תחמושת מיוחדת ושדרוגים."
+    },
+    {
+      "id": "shop_weapons_corp",
+      "name": "Arasaka Tactical Armory",
+      "type": "WEAPON_DEALER",
+      "district": "NEON_CORE",
+      "gangId": "NET_SYNDICATE",
+      "x": 52,
+      "z": -12,
+      "colorHex": "#40C4FF",
+      "description": "נשק עילית, צלפים, משגרי פלזמה ותחמושת חודרת שריון."
+    },
+    {
+      "id": "shop_garage_main",
+      "name": "Dakota Fixer & Tuning Garage",
+      "type": "VEHICLE_GARAGE",
+      "district": "INDUSTRIAL",
+      "gangId": "CHROME_BRUISERS",
+      "x": -18,
+      "z": 52,
+      "colorHex": "#FFAB00",
+      "description": "רכישת רכבים, תיקון נזק, שיפור מהירות/שריון וניקוי מבוקשות (1-2★)."
+    },
+    {
+      "id": "shop_med_street",
+      "name": "Night Market MedTech & Supplies",
+      "type": "STREET_VENDOR",
+      "district": "HARBOR",
+      "gangId": "NCPD_CORP",
+      "x": 22,
+      "z": 26,
+      "colorHex": "#69F0AE",
+      "description": "ערכות ריפוי, חיזוקי מזון/שתייה (Buffs), רכיבי פריצה ומכירת שלל."
+    }
+  ]
+}
