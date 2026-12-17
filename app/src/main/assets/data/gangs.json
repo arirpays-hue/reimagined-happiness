@@ -1,0 +1,58 @@
+[
+  {
+    "id": "STREET_PUNKS",
+    "name": "Neon Vipers (Street Punks)",
+    "district": "SLUMS",
+    "style": "לוחמים מהירים, נשקים חמים וקפא\"פ בסמטאות ובשוק השחור.",
+    "preferredWeapons": [
+      "w_pulsar",
+      "w_katana",
+      "w_fenrir"
+    ],
+    "colorHex": "#FF00AA",
+    "initialReputation": 5,
+    "perkDescription": "הנחה אצל Ripperdoc הסמטאות וחוזי שוק שחור."
+  },
+  {
+    "id": "CHROME_BRUISERS",
+    "name": "Chrome Bruisers",
+    "district": "INDUSTRIAL",
+    "style": "לוחמים כבדים עם Gorilla Arms, Berserk, שוטגאנים ומשגרים.",
+    "preferredWeapons": [
+      "w_carnage",
+      "w_hammer",
+      "w_defender"
+    ],
+    "colorHex": "#FF6D00",
+    "initialReputation": -15,
+    "perkDescription": "גישה לנשק כבד ומוסך שריון במחיר מופחת."
+  },
+  {
+    "id": "NET_SYNDICATE",
+    "name": "Zero-Day Net Syndicate",
+    "district": "NEON_CORE",
+    "style": "האקרים ולוחמי טק/פלזמה עם רחפנים והגנות אלקטרוניות.",
+    "preferredWeapons": [
+      "w_kenshin",
+      "w_yinglong",
+      "w_widowmaker"
+    ],
+    "colorHex": "#00E5FF",
+    "initialReputation": 0,
+    "perkDescription": "הנחות על Cyberdecks ושתלי RAM במרכז הניאון."
+  },
+  {
+    "id": "NCPD_CORP",
+    "name": "NCPD & MaxTac",
+    "district": "HARBOR",
+    "style": "כוחות אכיפה, ניידות מרדף, SWAT ויחידת העלית MaxTac.",
+    "preferredWeapons": [
+      "w_shigure",
+      "w_masamune",
+      "w_satori"
+    ],
+    "colorHex": "#2979FF",
+    "initialReputation": 0,
+    "perkDescription": "ירידת חום מהירה יותר ופחות סיורים עוינים."
+  }
+]
